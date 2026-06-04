@@ -1,0 +1,24 @@
+{
+  "taskName": "doubao-mobile-example",
+  "mode": "separate",
+  "device": {
+    "adb": "/mnt/c/Users/Administrator/AppData/Local/Android/Sdk/platform-tools/adb.exe",
+    "serial": "emulator-5556"
+  },
+  "sessions": [
+    {
+      "sessionName": "q1",
+      "newChat": true,
+      "questions": [
+        "请用一句话说明重庆火锅为什么麻辣。"
+      ]
+    }
+  ],
+  "options": {
+    "sourceLimit": 3,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000,
+    "timeoutMs": 180000
+  },
+  "output": "results/doubao-mobile-example.json"
+}

@@ -1,0 +1,40 @@
+{
+  "taskName": "doubao-mobile-20260604-source-test",
+  "mode": "separate",
+  "thinking": null,
+  "device": {
+    "adb": "/mnt/c/Users/Administrator/AppData/Local/Android/Sdk/platform-tools/adb.exe",
+    "serial": "emulator-5556"
+  },
+  "sessions": [
+    {
+      "sessionName": "q1",
+      "newChat": true,
+      "thinking": null,
+      "questions": ["有什么好喝的儿童酸奶推荐"]
+    },
+    {
+      "sessionName": "q2",
+      "newChat": true,
+      "thinking": null,
+      "questions": ["有什么好喝的奶粉推荐"]
+    },
+    {
+      "sessionName": "q3",
+      "newChat": true,
+      "thinking": null,
+      "questions": ["2026有什么用的生活工具推荐"]
+    }
+  ],
+  "options": {
+    "sourceLimit": 3,
+    "waitStableSeconds": 6,
+    "intervalMs": 1000,
+    "timeoutMs": 240000,
+    "debug": {
+      "screenshots": false,
+      "currentFocus": false
+    }
+  },
+  "output": "results/doubao-mobile-20260604-source-test.json"
+}

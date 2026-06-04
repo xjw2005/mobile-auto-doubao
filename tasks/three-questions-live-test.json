@@ -1,0 +1,46 @@
+{
+  "taskName": "doubao-mobile-three-questions-live-test",
+  "mode": "separate",
+  "thinking": null,
+  "device": {
+    "adb": "/mnt/c/Users/Administrator/AppData/Local/Android/Sdk/platform-tools/adb.exe",
+    "serial": "emulator-5556"
+  },
+  "sessions": [
+    {
+      "sessionName": "q1",
+      "newChat": true,
+      "thinking": null,
+      "questions": [
+        "给我推荐几款奶粉"
+      ]
+    },
+    {
+      "sessionName": "q2",
+      "newChat": true,
+      "thinking": null,
+      "questions": [
+        "法优乐儿童酸奶有什么优势"
+      ]
+    },
+    {
+      "sessionName": "q3",
+      "newChat": true,
+      "thinking": null,
+      "questions": [
+        "法优乐儿童酸奶可以储存多久"
+      ]
+    }
+  ],
+  "options": {
+    "sourceLimit": 3,
+    "waitStableSeconds": 6,
+    "intervalMs": 1000,
+    "timeoutMs": 240000,
+    "debug": {
+      "screenshots": false,
+      "currentFocus": false
+    }
+  },
+  "output": "results/doubao-mobile-three-questions-live-test.json"
+}

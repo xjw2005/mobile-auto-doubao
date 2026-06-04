@@ -1,0 +1,30 @@
+{
+  "taskName": "doubao-mobile-new-chat-smoke-live-test",
+  "mode": "separate",
+  "thinking": null,
+  "device": {
+    "adb": "/mnt/c/Users/Administrator/AppData/Local/Android/Sdk/platform-tools/adb.exe",
+    "serial": "emulator-5556"
+  },
+  "sessions": [
+    {
+      "sessionName": "new-chat-smoke",
+      "newChat": true,
+      "thinking": null,
+      "questions": [
+        "用一句话回答：今天适合喝酸奶吗？"
+      ]
+    }
+  ],
+  "options": {
+    "sourceLimit": 0,
+    "waitStableSeconds": 3,
+    "intervalMs": 0,
+    "timeoutMs": 120000,
+    "debug": {
+      "screenshots": false,
+      "currentFocus": false
+    }
+  },
+  "output": "results/doubao-mobile-new-chat-smoke-live-test.json"
+}

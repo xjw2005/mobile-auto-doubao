@@ -1,0 +1,26 @@
+{
+  "taskName": "doubao-mobile-yogurt-live-test",
+  "mode": "separate",
+  "thinking": false,
+  "device": {
+    "adb": "/mnt/c/Users/Administrator/AppData/Local/Android/Sdk/platform-tools/adb.exe",
+    "serial": "emulator-5556"
+  },
+  "sessions": [
+    {
+      "sessionName": "yogurt-q1",
+      "newChat": true,
+      "thinking": true,
+      "questions": [
+        "请用一句话回答：酸奶和牛奶的主要区别是什么？"
+      ]
+    }
+  ],
+  "options": {
+    "sourceLimit": 2,
+    "waitStableSeconds": 5,
+    "intervalMs": 1000,
+    "timeoutMs": 180000
+  },
+  "output": "results/doubao-mobile-yogurt-live-test.json"
+}

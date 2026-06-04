@@ -1,0 +1,10 @@
+DEFAULT_ADB = "/mnt/c/Users/Administrator/AppData/Local/Android/Sdk/platform-tools/adb.exe"
+DEFAULT_SERIAL = "emulator-5556"
+DOUBAO_PACKAGE = "com.larus.nova"
+REFERENCE_CONTENT_ID = "com.larus.nova:id/tv_reference_content"
+INPUT_ID = "com.larus.nova:id/input_text"
+SHARE_BUTTON_ID = "com.larus.nova:id/btn_share"
+ADB_KEYBOARD_IME = "com.android.adbkeyboard/.AdbIME"
+
+ACTION_SEND_ID = "com.larus.nova:id/action_send"
+REFERENCE_TITLE_ID = "com.larus.nova:id/tv_reference_title"

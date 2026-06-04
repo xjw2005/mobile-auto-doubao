@@ -1,0 +1,30 @@
+{
+  "taskName": "doubao-mobile-milk-powder-live-test",
+  "mode": "separate",
+  "thinking": false,
+  "device": {
+    "adb": "/mnt/c/Users/Administrator/AppData/Local/Android/Sdk/platform-tools/adb.exe",
+    "serial": "emulator-5556"
+  },
+  "sessions": [
+    {
+      "sessionName": "milk-powder-q1",
+      "newChat": true,
+      "thinking": true,
+      "questions": [
+        "给我推荐几款奶粉。"
+      ]
+    }
+  ],
+  "options": {
+    "sourceLimit": 3,
+    "waitStableSeconds": 6,
+    "intervalMs": 1000,
+    "timeoutMs": 240000,
+    "debug": {
+      "screenshots": false,
+      "currentFocus": false
+    }
+  },
+  "output": "results/doubao-mobile-milk-powder-live-test.json"
+}
